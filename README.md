@@ -1,1 +1,3 @@
 # TaskFlow-CPP
+
+TaskFlow is a task management system developed entirely in C++. It was designed to help users organize their daily routines by creating tasks, adding descriptions, setting priorities, tracking progress, and managing completed or pending activities. The application includes features such as task searching, editing, filtering, statistics, and task removal. It also uses file handling to save information locally, allowing users to close the program and continue where they left off. This project represents my progress in C++ and my practical experience with functions, vectors, loops, conditional statements, input validation, and file management.
